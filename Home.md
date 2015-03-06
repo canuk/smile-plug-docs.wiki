@@ -1,4 +1,4 @@
-Welcome to the smile-plug-docs wiki! This is a collection of "how-tos" that I made for myself as I worked on setting up the SMILEplug device using images created by the core SMILE team.
+Welcome to the smile-plug-docs wiki! This is a collection of how-tos and notes that I made for myself as I worked on setting up the SMILEplug device using images created by the core SMILE team.
 
 __VirtualBox on OS X__
 * Setting up VirtualBox with Elementary OS
