@@ -35,3 +35,12 @@ some examples:
 `screen /dev/tty.usbserial-FTXOUTI5 115200`
 
 *note that the FTWKUEYAB part may be different with your JTAG module*
+
+## Yosemite Notes
+
+The FTDI drivers are not authorized.
+
+You have to put your Mac into developer mode, where it won't check for signing authorization from any driver
+`sudo nvram boot-args="kext-dev-mode=1"`
+
+http://www.esthermofet.com/?p=1509
